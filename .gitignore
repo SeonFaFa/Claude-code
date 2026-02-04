@@ -1,0 +1,33 @@
+# 민감 정보
+.env
+*.secret
+credentials/
+api-keys/
+
+# 대용량 원시 데이터
+investment-files/data/raw/*.csv
+investment-files/data/raw/*.xlsx
+*.zip
+*.tar.gz
+
+# OS 파일
+.DS_Store
+Thumbs.db
+
+# 텔레그램 세션 파일
+*.session
+*.session-journal
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# 임시 파일
+*.tmp
+*.bak
+.cache/

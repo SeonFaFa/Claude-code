@@ -1,0 +1,75 @@
+# 텔레그램 투자 채널 관리 목록
+# 새 채널 추가 시 아래 형식을 따라주세요
+
+channels:
+
+  # ── 암호화폐 ──────────────────────────
+  crypto:
+    - name: ""           # 채널명 입력
+      handle: ""         # @채널핸들
+      category: crypto
+      subcategory: ""    # btc, altcoin, defi, nft 등
+      language: ko
+      priority: high     # high / medium / low
+      notes: ""
+
+  # ── 한국 주식 ─────────────────────────
+  stocks-kr:
+    - name: ""
+      handle: ""
+      category: stocks-kr
+      subcategory: ""    # large-cap, small-cap, ipo, sector 등
+      language: ko
+      priority: high
+      notes: ""
+
+  # ── 미국 주식 ─────────────────────────
+  stocks-us:
+    - name: ""
+      handle: ""
+      category: stocks-us
+      subcategory: ""    # tech, value, growth, etf 등
+      language: ko
+      priority: high
+      notes: ""
+
+  # ── 거시경제 ──────────────────────────
+  macro:
+    - name: ""
+      handle: ""
+      category: macro
+      subcategory: ""    # fed, inflation, rates, fx 등
+      language: ko
+      priority: high
+      notes: ""
+
+  # ── 부동산 ────────────────────────────
+  realestate:
+    - name: ""
+      handle: ""
+      category: realestate
+      subcategory: ""    # apt, commercial, reit, policy 등
+      language: ko
+      priority: medium
+      notes: ""
+
+  # ── 기타 ──────────────────────────────
+  others:
+    - name: ""
+      handle: ""
+      category: others
+      subcategory: ""
+      language: ko
+      priority: low
+      notes: ""
+
+# ── 설정 ────────────────────────────────
+settings:
+  default_priority: medium
+  categories:
+    - crypto
+    - stocks-kr
+    - stocks-us
+    - macro
+    - realestate
+    - others
